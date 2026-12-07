@@ -22,4 +22,4 @@ RUN composer dump-autoload --optimize --no-dev \
 
 ENV PHP_CLI_SERVER_WORKERS=4
 EXPOSE 8001
-ENTRYPOINT ["docker/entrypoint.sh"]
+ENTRYPOINT ["sh", "docker/entrypoint.sh"]
