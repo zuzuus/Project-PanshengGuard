@@ -20,6 +20,6 @@ RUN composer dump-autoload --optimize --no-dev \
  && mkdir -p storage/framework/cache/data storage/framework/sessions storage/framework/views storage/logs bootstrap/cache \
  && chmod +x docker/entrypoint.sh
 
-ENV PHP_CLI_SERVER_WORKERS=4
+ENV PHP_CLI_SERVER_WORKERS=1
 EXPOSE 8001
 ENTRYPOINT ["sh", "docker/entrypoint.sh"]
